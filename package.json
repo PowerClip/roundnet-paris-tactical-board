@@ -1,0 +1,13 @@
+{
+  "name": "roundnet-paris-tactical-board",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone tactical board and animation editor for Roundnet Paris",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --bind 127.0.0.1",
+    "test": "node test_tactics.cjs && node test_resources.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
